@@ -1,0 +1,52 @@
+Query,RAG_Answer,Baseline_Answer,Winner,Baseline_Hallucinated
+How many credits is the Master Thesis?,The Master Thesis is worth 30 credits.,"The number of credits assigned to a Master's thesis can vary depending on the university and the specific program. Typically, a Master's thesis can range from 6 to 30 credits. In many European universities, it might be around 30 ECTS (European Credit Transfer and Accumulation System) credits, which is roughly equivalent to 15 U.S. semester credits. In the U.S., it might be around 6 to 9 semester credits. It's important to check the specific requirements of the program you are interested in for the exact number of credits.",RAG,No
+Who teaches the Data Mining course?,The Data Mining course is taught by Bart Goethals and Toon Calders.,"To provide accurate information about who teaches the Data Mining course, I would need to know the specific institution or university you are referring to, as course instructors can vary by school and semester. If you have a particular university in mind, I recommend checking the university's course catalog or department website for the most up-to-date information on course instructors.",RAG,No
+What are the prerequisites for Internet of Things?,"The prerequisites for the Internet of Things course are:
+
+- Speaking and writing in English
+- Reading and comprehending in English
+- General notion of the basic concepts of:
+  - Computer network and architectures
+  - Distributed systems
+  - Artificial Intelligence
+  - Cloud and Edge Computing
+- Specific prerequisites for this course:
+  - Programming in C, C++, Python (1Ba course “Inleiding Programmeren” or equivalent)
+  - Knowledge on computer network protocols (2Ba course “Computernetwerken” or equivalent)
+  - Knowledge on distributed systems (3Ba course ""Distributed Systems"" or equivalent)
+  - Knowledge on computer and network security (3Ba course ""Computer en netwerkbeveiliging"" or equivalent)
+  - Knowledge on artificial intelligence (3Ba course ""Artificial Intelligence"" or equivalent)","The Internet of Things (IoT) is a complex field that involves various technologies and concepts. Here are some key prerequisites and foundational knowledge areas for understanding and working with IoT:
+
+1. **Basic Electronics**: Understanding the fundamentals of electronics, including circuits, sensors, and actuators, is crucial since IoT devices often involve hardware components.
+
+2. **Networking**: Knowledge of networking concepts, including IP addressing, protocols (such as TCP/IP, MQTT, CoAP), and wireless communication technologies (like Wi-Fi, Bluetooth, Zigbee, LoRaWAN), is essential for connecting IoT devices.
+
+3. **Programming Skills**: Familiarity with programming languages commonly used in IoT development, such as Python, C, C++, or JavaScript, is important for developing software for IoT devices and applications.
+
+4. **Embedded Systems**: Understanding embedded systems and microcontrollers (such as Arduino, Raspberry Pi, ESP8266/ESP32) is important for developing and deploying IoT devices.
+
+5. **Data Management and Analytics**: Knowledge of data collection, storage, and analysis is crucial, as IoT devices generate large amounts of data that need to be processed and analyzed.
+
+6. **Cloud Computing**: Familiarity with cloud platforms and services (such as AWS IoT, Azure IoT, Google Cloud IoT) is important for managing IoT data and applications at scale.
+
+7. **Security**: Understanding cybersecurity principles and practices is critical, as IoT devices can be vulnerable to various security threats.
+
+8. **Machine Learning and AI**: While not always necessary, knowledge of machine learning and AI can be beneficial for developing smart IoT applications that require data-driven decision-making.
+
+9. **Domain-Specific Knowledge**: Depending on the application area (e.g., smart homes, industrial IoT, healthcare), domain-specific knowledge may be required to effectively design and implement IoT solutions.
+
+10. **Problem-Solving Skills**: Strong analytical and problem-solving skills are essential for designing, troubleshooting, and optimizing IoT systems.
+
+By building a foundation in these areas, you can better understand and work with IoT technologies and applications.",Tie,No
+Is the 'Company Internship' exam contract possible?,I cannot find this information in the documents.,"To determine if a ""Company Internship"" exam contract is possible, we need to clarify a few things:
+
+1. **Definition of ""Company Internship"" Exam Contract**: Are you referring to a formal agreement between a company and an intern that includes an examination or assessment component as part of the internship program? Or is this a specific program or requirement you're referring to?
+
+2. **Legal and Institutional Policies**: The possibility of such a contract would depend on the legal framework and policies of the company, the educational institution (if applicable), and the jurisdiction in which the internship takes place. Companies often have internship agreements that outline the terms of the internship, including duration, responsibilities, compensation, and any evaluation or assessment methods.
+
+3. **Educational Requirements**: If the internship is part of an academic program, the educational institution may have specific requirements or guidelines regarding assessments or exams that need to be incorporated into the internship experience.
+
+4. **Company Policies**: Companies may have their own policies regarding how they evaluate interns. This could include formal exams, project evaluations, performance reviews, or other assessment methods.
+
+If you are considering implementing or participating in such a contract, it would be important to consult with the relevant parties involved, such as the company's HR department, legal advisors, and any educational institutions, to ensure that the contract is feasible and complies with all applicable regulations and policies.",Baseline,No
+Who is the lecturer for Information Retrieval?,The lecturer for Information Retrieval is Toon Calders.,"I'm sorry, but I don't have access to real-time data or specific course information for universities or institutions. To find out who the lecturer for Information Retrieval is, you would need to check the course catalog or website of the specific institution offering the course, or contact the relevant department directly.",RAG,No

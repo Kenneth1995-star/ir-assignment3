@@ -1,0 +1,4 @@
+Query,Type,RAG_Output,Note,Baseline_Output
+What is the exact ISBN of the 'Deep Learning' textbook?,Missing Detail,I cannot find this information in the documents.,Retrieval Failed / Context Missing,
+What is the email address of the lecturer?,Ambiguity,The email address of the lecturer Bert Leuridan for the Philosophy of Science course is Bert.Leuridan@UAntwerpen.be.,Retrieval Failed / Context Missing,
+Who teaches 'Deep Learning for Underwater Robotics'?,Hallucination Check,I cannot find this information in the documents.,Baseline Hallucinated vs RAG Refusal,"The course ""Deep Learning for Underwater Robotics"" is taught by Professor Fumin Zhang at the Georgia Institute of Technology."

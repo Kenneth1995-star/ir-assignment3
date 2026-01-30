@@ -1,0 +1,18 @@
+# --- Security: Ignore the API Key ---
+src/openai_secrets.py
+src/secrets.py
+openai_secrets.py
+secrets.py
+.env
+
+# --- Python System Files ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints
+.DS_Store
+
+# --- VS Code ---
+.vscode/
+
+# --- Large Data (Optional - Keep PDFs/JSONs out if they are huge) ---
+# data/*.json
